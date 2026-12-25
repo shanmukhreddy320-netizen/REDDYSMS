@@ -150,7 +150,7 @@ SUPPORT_LINK = "https://t.me/vip_reddy"
 #    ব্যবহার হয় (live, restart ছাড়াই)।
 FETCH_COUNT_DEFAULT    = 1      # -> Set Num Count
 FORCE_JOIN_TTL_DEFAULT = 45     # verify cache সময় (সেকেন্ড)
-CHANNEL_URL_DEFAULT    = "https://t.me/ReddyAdsAgency"
+CHANNEL_URL_DEFAULT    = "https://t.me/ReddyAnnaAdsHub"
 GET_NUMBER_URL_DEFAULT = "https://t.me/ReddyKingNumber_bot"
 CUSTOM_MASK_DEFAULT    = "••"
 SHOW_FULL_SMS_DEFAULT  = False  # -> Toggle Full SMS
